@@ -1,20 +1,20 @@
 {
-  "generated": "2026-11-28T13:05:15Z",
+  "generated": "2026-11-29T13:27:20Z",
   "method": "harmonic tide model \u2014 see scripts/tide/TIDES.md",
-  "fit_rms_m": 0.11,
+  "fit_rms_m": 0.109,
   "accuracy_check_against_training_points": {
     "time_rms_minutes": 27.5,
-    "height_rms_m": 0.127,
+    "height_rms_m": 0.129,
     "n_points": 113
   },
   "fitted_from": [
     "programme-2026.csv (113 points)",
-    "tides-official.csv (51 points, station offset +0 min, +0.0 m)"
+    "tides-official.csv (52 points, station offset +0 min, +0.0 m)"
   ],
-  "n_training_points": 164,
+  "n_training_points": 165,
   "window": [
-    "2026-11-28",
-    "2028-11-26"
+    "2026-11-29",
+    "2028-11-27"
   ],
   "n_real": 7,
   "official_station_offset": {
@@ -24,25 +24,19 @@
     "metres": 0.0,
     "spread_minutes": 0
   },
-  "official_points_used": 51,
+  "official_points_used": 52,
   "official_shown_in_app": true,
   "forecast_note": "Tide from the club's tide table for the BSC pontoon. \u00a9 National Oceanography Centre.",
   "estimate_vs_official": {
-    "n_days": 51,
-    "time_rms_minutes": 111.5,
+    "n_days": 52,
+    "time_rms_minutes": 110.5,
     "time_mean_minutes": 7.5,
     "time_max_abs_minutes": 779,
-    "height_rms_m": 0.1,
+    "height_rms_m": 0.099,
     "compared_with": "official, offset-adjusted"
   },
   "n_modelled": 723,
   "tides": [
-    {
-      "date": "2026-11-28",
-      "time": "15:02",
-      "height": 3.5,
-      "source": "Forecast"
-    },
     {
       "date": "2026-11-29",
       "time": "15:52",
@@ -85,9 +79,9 @@
     },
     {
       "date": "2026-12-05",
-      "time": "09:52",
+      "time": "09:40",
       "height": 2.8,
-      "source": "Estimated"
+      "source": "Forecast"
     },
     {
       "date": "2026-12-06",
@@ -128,7 +122,7 @@
     {
       "date": "2026-12-12",
       "time": "14:27",
-      "height": 3.2,
+      "height": 3.1,
       "source": "Estimated"
     },
     {
@@ -151,13 +145,13 @@
     },
     {
       "date": "2026-12-16",
-      "time": "16:46",
+      "time": "16:45",
       "height": 2.4,
       "source": "Estimated"
     },
     {
       "date": "2026-12-17",
-      "time": "17:50",
+      "time": "17:49",
       "height": 2.2,
       "source": "Estimated"
     },
@@ -175,7 +169,7 @@
     },
     {
       "date": "2026-12-20",
-      "time": "09:20",
+      "time": "09:21",
       "height": 2.6,
       "source": "Estimated"
     },
@@ -211,7 +205,7 @@
     },
     {
       "date": "2026-12-26",
-      "time": "13:55",
+      "time": "13:54",
       "height": 3.6,
       "source": "Estimated"
     },
@@ -235,13 +229,13 @@
     },
     {
       "date": "2026-12-30",
-      "time": "16:55",
+      "time": "16:54",
       "height": 2.7,
       "source": "Estimated"
     },
     {
       "date": "2026-12-31",
-      "time": "18:03",
+      "time": "18:02",
       "height": 2.5,
       "source": "Estimated",
       "alt": {
@@ -323,7 +317,7 @@
     },
     {
       "date": "2027-01-13",
-      "time": "15:37",
+      "time": "15:36",
       "height": 2.7,
       "source": "Estimated"
     },
@@ -335,13 +329,13 @@
     },
     {
       "date": "2027-01-15",
-      "time": "17:09",
+      "time": "17:08",
       "height": 2.3,
       "source": "Estimated"
     },
     {
       "date": "2027-01-16",
-      "time": "18:27",
+      "time": "18:26",
       "height": 2.2,
       "source": "Estimated",
       "alt": {
@@ -363,7 +357,7 @@
     },
     {
       "date": "2027-01-19",
-      "time": "09:56",
+      "time": "09:57",
       "height": 2.8,
       "source": "Estimated"
     },
@@ -417,7 +411,7 @@
     },
     {
       "date": "2027-01-28",
-      "time": "16:30",
+      "time": "16:29",
       "height": 2.7,
       "source": "Estimated"
     },
@@ -505,19 +499,19 @@
     },
     {
       "date": "2027-02-11",
-      "time": "15:15",
+      "time": "15:14",
       "height": 2.8,
       "source": "Estimated"
     },
     {
       "date": "2027-02-12",
-      "time": "15:53",
+      "time": "15:52",
       "height": 2.7,
       "source": "Estimated"
     },
     {
       "date": "2027-02-13",
-      "time": "16:40",
+      "time": "16:39",
       "height": 2.5,
       "source": "Estimated"
     },
@@ -601,14 +595,14 @@
     },
     {
       "date": "2027-02-27",
-      "time": "16:51",
+      "time": "16:50",
       "height": 2.5,
       "source": "Estimated"
     },
     {
       "date": "2027-02-28",
       "time": "17:51",
-      "height": 2.2,
+      "height": 2.3,
       "source": "Estimated",
       "alt": {
         "time": "05:12",
@@ -617,7 +611,7 @@
     },
     {
       "date": "2027-03-01",
-      "time": "06:27",
+      "time": "06:28",
       "height": 2.5,
       "source": "Estimated"
     },
@@ -635,7 +629,7 @@
     },
     {
       "date": "2027-03-04",
-      "time": "10:43",
+      "time": "10:44",
       "height": 2.6,
       "source": "Estimated"
     },
@@ -677,13 +671,13 @@
     },
     {
       "date": "2027-03-11",
-      "time": "14:22",
+      "time": "14:21",
       "height": 3.1,
       "source": "Estimated"
     },
     {
       "date": "2027-03-12",
-      "time": "14:55",
+      "time": "14:54",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -777,7 +771,7 @@
     },
     {
       "date": "2027-03-27",
-      "time": "15:39",
+      "time": "15:38",
       "height": 2.8,
       "source": "Estimated"
     },
@@ -789,13 +783,13 @@
     },
     {
       "date": "2027-03-29",
-      "time": "18:02",
+      "time": "18:01",
       "height": 2.3,
       "source": "Estimated"
     },
     {
       "date": "2027-03-30",
-      "time": "19:05",
+      "time": "19:04",
       "height": 2.1,
       "source": "Estimated",
       "alt": {
@@ -847,7 +841,7 @@
     },
     {
       "date": "2027-04-07",
-      "time": "14:02",
+      "time": "14:01",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -871,7 +865,7 @@
     },
     {
       "date": "2027-04-11",
-      "time": "16:14",
+      "time": "16:13",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -893,7 +887,7 @@
       "height": 2.6,
       "source": "Estimated",
       "alt": {
-        "time": "06:32",
+        "time": "06:31",
         "height": 2.8
       }
     },
@@ -929,13 +923,13 @@
     },
     {
       "date": "2027-04-20",
-      "time": "13:21",
+      "time": "13:20",
       "height": 3.3,
       "source": "Estimated"
     },
     {
       "date": "2027-04-21",
-      "time": "13:59",
+      "time": "13:58",
       "height": 3.3,
       "source": "Estimated"
     },
@@ -977,7 +971,7 @@
     },
     {
       "date": "2027-04-28",
-      "time": "18:03",
+      "time": "18:02",
       "height": 2.3,
       "source": "Estimated"
     },
@@ -987,7 +981,7 @@
       "height": 2.2,
       "source": "Estimated",
       "alt": {
-        "time": "19:10",
+        "time": "19:09",
         "height": 2.2
       }
     },
@@ -1023,7 +1017,7 @@
     },
     {
       "date": "2027-05-05",
-      "time": "13:10",
+      "time": "13:09",
       "height": 2.9,
       "source": "Estimated"
     },
@@ -1053,7 +1047,7 @@
     },
     {
       "date": "2027-05-10",
-      "time": "15:57",
+      "time": "15:56",
       "height": 3.2,
       "source": "Estimated"
     },
@@ -1065,7 +1059,7 @@
     },
     {
       "date": "2027-05-12",
-      "time": "17:27",
+      "time": "17:26",
       "height": 2.9,
       "source": "Estimated"
     },
@@ -1155,13 +1149,13 @@
     },
     {
       "date": "2027-05-27",
-      "time": "17:21",
+      "time": "17:20",
       "height": 2.5,
       "source": "Estimated"
     },
     {
       "date": "2027-05-28",
-      "time": "18:08",
+      "time": "18:07",
       "height": 2.4,
       "source": "Estimated"
     },
@@ -1219,19 +1213,19 @@
     },
     {
       "date": "2027-06-06",
-      "time": "14:27",
+      "time": "14:26",
       "height": 3.4,
       "source": "Estimated"
     },
     {
       "date": "2027-06-07",
-      "time": "15:03",
+      "time": "15:02",
       "height": 3.4,
       "source": "Estimated"
     },
     {
       "date": "2027-06-08",
-      "time": "15:41",
+      "time": "15:40",
       "height": 3.4,
       "source": "Estimated"
     },
@@ -1249,13 +1243,13 @@
     },
     {
       "date": "2027-06-11",
-      "time": "18:03",
+      "time": "18:02",
       "height": 2.9,
       "source": "Estimated"
     },
     {
       "date": "2027-06-12",
-      "time": "06:55",
+      "time": "06:54",
       "height": 2.6,
       "source": "Estimated",
       "alt": {
@@ -1331,7 +1325,7 @@
     },
     {
       "date": "2027-06-24",
-      "time": "16:19",
+      "time": "16:18",
       "height": 2.9,
       "source": "Estimated"
     },
@@ -1355,13 +1349,13 @@
     },
     {
       "date": "2027-06-28",
-      "time": "07:44",
+      "time": "07:43",
       "height": 2.0,
       "source": "Estimated"
     },
     {
       "date": "2027-06-29",
-      "time": "09:33",
+      "time": "09:32",
       "height": 2.1,
       "source": "Estimated"
     },
@@ -1521,7 +1515,7 @@
     },
     {
       "date": "2027-07-25",
-      "time": "17:08",
+      "time": "17:07",
       "height": 2.8,
       "source": "Estimated"
     },
@@ -1533,7 +1527,7 @@
     },
     {
       "date": "2027-07-27",
-      "time": "06:44",
+      "time": "06:43",
       "height": 2.2,
       "source": "Estimated",
       "alt": {
@@ -1567,7 +1561,7 @@
     },
     {
       "date": "2027-08-01",
-      "time": "12:36",
+      "time": "12:35",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -1579,13 +1573,13 @@
     },
     {
       "date": "2027-08-03",
-      "time": "13:54",
+      "time": "13:53",
       "height": 3.5,
       "source": "Estimated"
     },
     {
       "date": "2027-08-04",
-      "time": "14:32",
+      "time": "14:31",
       "height": 3.6,
       "source": "Estimated"
     },
@@ -1621,7 +1615,7 @@
     },
     {
       "date": "2027-08-10",
-      "time": "07:03",
+      "time": "07:02",
       "height": 2.4,
       "source": "Estimated",
       "alt": {
@@ -1631,7 +1625,7 @@
     },
     {
       "date": "2027-08-11",
-      "time": "08:35",
+      "time": "08:34",
       "height": 2.2,
       "source": "Estimated"
     },
@@ -1721,7 +1715,7 @@
     },
     {
       "date": "2027-08-26",
-      "time": "07:24",
+      "time": "07:23",
       "height": 2.3,
       "source": "Estimated"
     },
@@ -1733,7 +1727,7 @@
     },
     {
       "date": "2027-08-28",
-      "time": "10:26",
+      "time": "10:25",
       "height": 2.5,
       "source": "Estimated"
     },
@@ -1745,7 +1739,7 @@
     },
     {
       "date": "2027-08-30",
-      "time": "12:15",
+      "time": "12:14",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -1799,7 +1793,7 @@
     },
     {
       "date": "2027-09-08",
-      "time": "18:54",
+      "time": "18:55",
       "height": 2.6,
       "source": "Estimated",
       "alt": {
@@ -1809,7 +1803,7 @@
     },
     {
       "date": "2027-09-09",
-      "time": "07:37",
+      "time": "07:36",
       "height": 2.2,
       "source": "Estimated"
     },
@@ -1881,7 +1875,7 @@
     },
     {
       "date": "2027-09-21",
-      "time": "16:32",
+      "time": "16:31",
       "height": 3.2,
       "source": "Estimated"
     },
@@ -1893,7 +1887,7 @@
     },
     {
       "date": "2027-09-23",
-      "time": "18:19",
+      "time": "18:18",
       "height": 2.7,
       "source": "Estimated"
     },
@@ -1909,7 +1903,7 @@
     },
     {
       "date": "2027-09-25",
-      "time": "08:15",
+      "time": "08:14",
       "height": 2.4,
       "source": "Estimated"
     },
@@ -2009,13 +2003,13 @@
     },
     {
       "date": "2027-10-11",
-      "time": "10:59",
+      "time": "11:00",
       "height": 2.3,
       "source": "Estimated"
     },
     {
       "date": "2027-10-12",
-      "time": "11:46",
+      "time": "11:47",
       "height": 2.6,
       "source": "Estimated"
     },
@@ -2027,7 +2021,7 @@
     },
     {
       "date": "2027-10-14",
-      "time": "12:54",
+      "time": "12:55",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -2069,7 +2063,7 @@
     },
     {
       "date": "2027-10-21",
-      "time": "17:02",
+      "time": "17:01",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -2175,7 +2169,7 @@
     },
     {
       "date": "2027-11-07",
-      "time": "05:46",
+      "time": "05:45",
       "height": 2.2,
       "source": "Estimated",
       "alt": {
@@ -2191,7 +2185,7 @@
     },
     {
       "date": "2027-11-09",
-      "time": "09:03",
+      "time": "09:04",
       "height": 2.2,
       "source": "Estimated"
     },
@@ -2281,13 +2275,13 @@
     },
     {
       "date": "2027-11-24",
-      "time": "09:02",
+      "time": "09:03",
       "height": 2.7,
       "source": "Estimated"
     },
     {
       "date": "2027-11-25",
-      "time": "10:12",
+      "time": "10:13",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -2299,7 +2293,7 @@
     },
     {
       "date": "2027-11-27",
-      "time": "11:53",
+      "time": "11:54",
       "height": 3.4,
       "source": "Estimated"
     },
@@ -2341,7 +2335,7 @@
     },
     {
       "date": "2027-12-04",
-      "time": "16:10",
+      "time": "16:09",
       "height": 2.6,
       "source": "Estimated"
     },
@@ -2365,13 +2359,13 @@
     },
     {
       "date": "2027-12-08",
-      "time": "07:42",
+      "time": "07:43",
       "height": 2.2,
       "source": "Estimated"
     },
     {
       "date": "2027-12-09",
-      "time": "09:17",
+      "time": "09:18",
       "height": 2.4,
       "source": "Estimated"
     },
@@ -2383,7 +2377,7 @@
     },
     {
       "date": "2027-12-11",
-      "time": "11:02",
+      "time": "11:03",
       "height": 2.9,
       "source": "Estimated"
     },
@@ -2419,7 +2413,7 @@
     },
     {
       "date": "2027-12-17",
-      "time": "14:48",
+      "time": "14:47",
       "height": 3.4,
       "source": "Estimated"
     },
@@ -2531,13 +2525,13 @@
     },
     {
       "date": "2028-01-04",
-      "time": "16:58",
+      "time": "16:57",
       "height": 2.2,
       "source": "Estimated"
     },
     {
       "date": "2028-01-05",
-      "time": "18:05",
+      "time": "18:04",
       "height": 2.0,
       "source": "Estimated",
       "alt": {
@@ -2553,7 +2547,7 @@
     },
     {
       "date": "2028-01-07",
-      "time": "08:16",
+      "time": "08:17",
       "height": 2.4,
       "source": "Estimated"
     },
@@ -2607,7 +2601,7 @@
     },
     {
       "date": "2028-01-16",
-      "time": "15:15",
+      "time": "15:14",
       "height": 3.2,
       "source": "Estimated"
     },
@@ -2641,7 +2635,7 @@
     },
     {
       "date": "2028-01-21",
-      "time": "08:00",
+      "time": "08:01",
       "height": 2.6,
       "source": "Estimated"
     },
@@ -2707,7 +2701,7 @@
     },
     {
       "date": "2028-02-01",
-      "time": "15:44",
+      "time": "15:43",
       "height": 2.6,
       "source": "Estimated"
     },
@@ -2719,7 +2713,7 @@
     },
     {
       "date": "2028-02-03",
-      "time": "17:11",
+      "time": "17:10",
       "height": 2.2,
       "source": "Estimated"
     },
@@ -2817,7 +2811,7 @@
       "height": 2.7,
       "source": "Estimated",
       "alt": {
-        "time": "18:45",
+        "time": "18:44",
         "height": 2.3
       }
     },
@@ -2895,19 +2889,19 @@
     },
     {
       "date": "2028-03-02",
-      "time": "15:53",
+      "time": "15:52",
       "height": 2.6,
       "source": "Estimated"
     },
     {
       "date": "2028-03-03",
-      "time": "16:37",
+      "time": "16:36",
       "height": 2.4,
       "source": "Estimated"
     },
     {
       "date": "2028-03-04",
-      "time": "17:40",
+      "time": "17:39",
       "height": 2.3,
       "source": "Estimated"
     },
@@ -2949,7 +2943,7 @@
     },
     {
       "date": "2028-03-11",
-      "time": "12:48",
+      "time": "12:47",
       "height": 3.4,
       "source": "Estimated"
     },
@@ -2979,7 +2973,7 @@
     },
     {
       "date": "2028-03-16",
-      "time": "16:05",
+      "time": "16:04",
       "height": 2.8,
       "source": "Estimated"
     },
@@ -2991,7 +2985,7 @@
     },
     {
       "date": "2028-03-18",
-      "time": "17:58",
+      "time": "17:57",
       "height": 2.3,
       "source": "Estimated",
       "alt": {
@@ -3067,7 +3061,7 @@
     },
     {
       "date": "2028-03-30",
-      "time": "15:56",
+      "time": "15:55",
       "height": 2.9,
       "source": "Estimated"
     },
@@ -3085,7 +3079,7 @@
     },
     {
       "date": "2028-04-02",
-      "time": "18:07",
+      "time": "18:06",
       "height": 2.5,
       "source": "Estimated"
     },
@@ -3143,7 +3137,7 @@
     },
     {
       "date": "2028-04-11",
-      "time": "14:49",
+      "time": "14:48",
       "height": 3.4,
       "source": "Estimated"
     },
@@ -3155,7 +3149,7 @@
     },
     {
       "date": "2028-04-13",
-      "time": "16:03",
+      "time": "16:02",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -3189,7 +3183,7 @@
     },
     {
       "date": "2028-04-18",
-      "time": "08:40",
+      "time": "08:41",
       "height": 2.3,
       "source": "Estimated"
     },
@@ -3231,7 +3225,7 @@
     },
     {
       "date": "2028-04-25",
-      "time": "14:09",
+      "time": "14:08",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -3249,7 +3243,7 @@
     },
     {
       "date": "2028-04-28",
-      "time": "15:36",
+      "time": "15:35",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -3267,23 +3261,23 @@
     },
     {
       "date": "2028-05-01",
-      "time": "17:43",
+      "time": "17:42",
       "height": 2.7,
       "source": "Estimated"
     },
     {
       "date": "2028-05-02",
-      "time": "18:50",
+      "time": "18:49",
       "height": 2.6,
       "source": "Estimated",
       "alt": {
-        "time": "06:30",
+        "time": "06:29",
         "height": 2.6
       }
     },
     {
       "date": "2028-05-03",
-      "time": "07:55",
+      "time": "07:54",
       "height": 2.5,
       "source": "Estimated"
     },
@@ -3301,7 +3295,7 @@
     },
     {
       "date": "2028-05-06",
-      "time": "11:49",
+      "time": "11:48",
       "height": 2.9,
       "source": "Estimated"
     },
@@ -3337,13 +3331,13 @@
     },
     {
       "date": "2028-05-12",
-      "time": "15:43",
+      "time": "15:42",
       "height": 3.2,
       "source": "Estimated"
     },
     {
       "date": "2028-05-13",
-      "time": "16:18",
+      "time": "16:17",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -3367,7 +3361,7 @@
     },
     {
       "date": "2028-05-17",
-      "time": "07:37",
+      "time": "07:36",
       "height": 2.2,
       "source": "Estimated"
     },
@@ -3433,7 +3427,7 @@
     },
     {
       "date": "2028-05-28",
-      "time": "15:54",
+      "time": "15:53",
       "height": 3.2,
       "source": "Estimated"
     },
@@ -3463,7 +3457,7 @@
     },
     {
       "date": "2028-06-02",
-      "time": "08:56",
+      "time": "08:55",
       "height": 2.4,
       "source": "Estimated"
     },
@@ -3493,7 +3487,7 @@
     },
     {
       "date": "2028-06-07",
-      "time": "13:40",
+      "time": "13:39",
       "height": 3.3,
       "source": "Estimated"
     },
@@ -3505,7 +3499,7 @@
     },
     {
       "date": "2028-06-09",
-      "time": "14:50",
+      "time": "14:49",
       "height": 3.3,
       "source": "Estimated"
     },
@@ -3587,7 +3581,7 @@
     },
     {
       "date": "2028-06-22",
-      "time": "13:22",
+      "time": "13:21",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -3605,7 +3599,7 @@
     },
     {
       "date": "2028-06-25",
-      "time": "15:01",
+      "time": "15:00",
       "height": 3.4,
       "source": "Estimated"
     },
@@ -3645,13 +3639,13 @@
     },
     {
       "date": "2028-07-01",
-      "time": "08:18",
+      "time": "08:17",
       "height": 2.4,
       "source": "Estimated"
     },
     {
       "date": "2028-07-02",
-      "time": "09:52",
+      "time": "09:51",
       "height": 2.4,
       "source": "Estimated"
     },
@@ -3669,7 +3663,7 @@
     },
     {
       "date": "2028-07-05",
-      "time": "12:44",
+      "time": "12:43",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -3681,7 +3675,7 @@
     },
     {
       "date": "2028-07-07",
-      "time": "13:58",
+      "time": "13:57",
       "height": 3.3,
       "source": "Estimated"
     },
@@ -3693,13 +3687,13 @@
     },
     {
       "date": "2028-07-09",
-      "time": "15:02",
+      "time": "15:01",
       "height": 3.2,
       "source": "Estimated"
     },
     {
       "date": "2028-07-10",
-      "time": "15:32",
+      "time": "15:31",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -3711,19 +3705,19 @@
     },
     {
       "date": "2028-07-12",
-      "time": "16:32",
+      "time": "16:31",
       "height": 2.9,
       "source": "Estimated"
     },
     {
       "date": "2028-07-13",
-      "time": "17:06",
+      "time": "17:05",
       "height": 2.7,
       "source": "Estimated"
     },
     {
       "date": "2028-07-14",
-      "time": "17:49",
+      "time": "17:48",
       "height": 2.5,
       "source": "Estimated"
     },
@@ -3733,13 +3727,13 @@
       "height": 2.4,
       "source": "Estimated",
       "alt": {
-        "time": "06:37",
+        "time": "06:36",
         "height": 2.1
       }
     },
     {
       "date": "2028-07-16",
-      "time": "08:11",
+      "time": "08:10",
       "height": 2.0,
       "source": "Estimated"
     },
@@ -3757,7 +3751,7 @@
     },
     {
       "date": "2028-07-19",
-      "time": "11:47",
+      "time": "11:46",
       "height": 2.5,
       "source": "Estimated"
     },
@@ -3887,7 +3881,7 @@
     },
     {
       "date": "2028-08-09",
-      "time": "15:38",
+      "time": "15:37",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -3917,7 +3911,7 @@
     },
     {
       "date": "2028-08-14",
-      "time": "06:49",
+      "time": "06:48",
       "height": 2.1,
       "source": "Estimated",
       "alt": {
@@ -3927,7 +3921,7 @@
     },
     {
       "date": "2028-08-15",
-      "time": "08:30",
+      "time": "08:29",
       "height": 2.1,
       "source": "Estimated"
     },
@@ -3951,7 +3945,7 @@
     },
     {
       "date": "2028-08-19",
-      "time": "12:36",
+      "time": "12:35",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -4005,7 +3999,7 @@
     },
     {
       "date": "2028-08-28",
-      "time": "07:01",
+      "time": "07:00",
       "height": 2.4,
       "source": "Estimated",
       "alt": {
@@ -4063,7 +4057,7 @@
     },
     {
       "date": "2028-09-06",
-      "time": "14:47",
+      "time": "14:48",
       "height": 3.3,
       "source": "Estimated"
     },
@@ -4105,7 +4099,7 @@
     },
     {
       "date": "2028-09-13",
-      "time": "07:22",
+      "time": "07:21",
       "height": 2.2,
       "source": "Estimated"
     },
@@ -4187,7 +4181,7 @@
       "height": 2.6,
       "source": "Estimated",
       "alt": {
-        "time": "06:24",
+        "time": "06:23",
         "height": 2.5
       }
     },
@@ -4283,7 +4277,7 @@
     },
     {
       "date": "2028-10-12",
-      "time": "06:40",
+      "time": "06:39",
       "height": 2.4,
       "source": "Estimated",
       "alt": {
@@ -4293,7 +4287,7 @@
     },
     {
       "date": "2028-10-13",
-      "time": "08:11",
+      "time": "08:10",
       "height": 2.4,
       "source": "Estimated"
     },
@@ -4353,7 +4347,7 @@
     },
     {
       "date": "2028-10-23",
-      "time": "16:45",
+      "time": "16:44",
       "height": 3.2,
       "source": "Estimated"
     },
@@ -4399,7 +4393,7 @@
     },
     {
       "date": "2028-10-30",
-      "time": "10:56",
+      "time": "10:57",
       "height": 2.7,
       "source": "Estimated"
     },
@@ -4459,7 +4453,7 @@
     },
     {
       "date": "2028-11-09",
-      "time": "16:56",
+      "time": "16:55",
       "height": 2.7,
       "source": "Estimated"
     },
@@ -4569,8 +4563,14 @@
     },
     {
       "date": "2028-11-26",
-      "time": "07:54",
+      "time": "07:55",
       "height": 2.3,
+      "source": "Estimated"
+    },
+    {
+      "date": "2028-11-27",
+      "time": "09:27",
+      "height": 2.4,
       "source": "Estimated"
     }
   ]
