@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T10:36:31Z",
+  "generated": "2026-12-19T10:05:59Z",
   "method": "harmonic tide model \u2014 see scripts/tide/TIDES.md",
   "fit_rms_m": 0.114,
   "accuracy_check_against_training_points": {
@@ -9,12 +9,12 @@
   },
   "fitted_from": [
     "programme-2026.csv (113 points)",
-    "tides-official.csv (71 points, station offset +0 min, +0.0 m)"
+    "tides-official.csv (72 points, station offset +0 min, +0.0 m)"
   ],
-  "n_training_points": 184,
+  "n_training_points": 185,
   "window": [
-    "2026-12-18",
-    "2028-12-16"
+    "2026-12-19",
+    "2028-12-17"
   ],
   "n_real": 7,
   "official_station_offset": {
@@ -24,29 +24,19 @@
     "metres": 0.0,
     "spread_minutes": 0
   },
-  "official_points_used": 71,
+  "official_points_used": 72,
   "official_shown_in_app": true,
   "forecast_note": "Tide from the club's tide table for the BSC pontoon. \u00a9 National Oceanography Centre.",
   "estimate_vs_official": {
-    "n_days": 71,
-    "time_rms_minutes": 95.5,
-    "time_mean_minutes": 9.7,
+    "n_days": 72,
+    "time_rms_minutes": 94.9,
+    "time_mean_minutes": 9.6,
     "time_max_abs_minutes": 779,
-    "height_rms_m": 0.123,
+    "height_rms_m": 0.122,
     "compared_with": "official, offset-adjusted"
   },
   "n_modelled": 723,
   "tides": [
-    {
-      "date": "2026-12-18",
-      "time": "06:01",
-      "height": 2.6,
-      "source": "Forecast",
-      "alt": {
-        "time": "18:45",
-        "height": 2.5
-      }
-    },
     {
       "date": "2026-12-19",
       "time": "07:05",
@@ -85,9 +75,9 @@
     },
     {
       "date": "2026-12-25",
-      "time": "13:15",
+      "time": "13:16",
       "height": 3.6,
-      "source": "Estimated"
+      "source": "Forecast"
     },
     {
       "date": "2026-12-26",
@@ -161,7 +151,7 @@
     },
     {
       "date": "2027-01-06",
-      "time": "12:08",
+      "time": "12:09",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -403,7 +393,7 @@
     },
     {
       "date": "2027-02-14",
-      "time": "17:34",
+      "time": "17:35",
       "height": 2.4,
       "source": "Estimated"
     },
@@ -427,7 +417,7 @@
     },
     {
       "date": "2027-02-18",
-      "time": "10:34",
+      "time": "10:35",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -869,7 +859,7 @@
     },
     {
       "date": "2027-04-30",
-      "time": "08:05",
+      "time": "08:06",
       "height": 2.1,
       "source": "Estimated"
     },
@@ -959,7 +949,7 @@
     },
     {
       "date": "2027-05-15",
-      "time": "08:57",
+      "time": "08:58",
       "height": 2.5,
       "source": "Estimated"
     },
@@ -1313,11 +1303,11 @@
     },
     {
       "date": "2027-07-11",
-      "time": "18:42",
+      "time": "18:43",
       "height": 2.8,
       "source": "Estimated",
       "alt": {
-        "time": "06:19",
+        "time": "06:20",
         "height": 2.6
       }
     },
@@ -1495,13 +1485,13 @@
     },
     {
       "date": "2027-08-09",
-      "time": "18:10",
+      "time": "18:11",
       "height": 2.8,
       "source": "Estimated"
     },
     {
       "date": "2027-08-10",
-      "time": "07:02",
+      "time": "07:03",
       "height": 2.4,
       "source": "Estimated",
       "alt": {
@@ -1695,7 +1685,7 @@
     },
     {
       "date": "2027-09-10",
-      "time": "09:53",
+      "time": "09:52",
       "height": 2.2,
       "source": "Estimated"
     },
@@ -2505,7 +2495,7 @@
     },
     {
       "date": "2028-01-19",
-      "time": "17:56",
+      "time": "17:57",
       "height": 2.5,
       "source": "Estimated",
       "alt": {
@@ -2687,7 +2677,7 @@
     },
     {
       "date": "2028-02-17",
-      "time": "17:25",
+      "time": "17:26",
       "height": 2.5,
       "source": "Estimated"
     },
@@ -2709,7 +2699,7 @@
     },
     {
       "date": "2028-02-20",
-      "time": "09:10",
+      "time": "09:11",
       "height": 2.6,
       "source": "Estimated"
     },
@@ -2722,7 +2712,7 @@
     {
       "date": "2028-02-22",
       "time": "11:19",
-      "height": 2.8,
+      "height": 2.9,
       "source": "Estimated"
     },
     {
@@ -2887,7 +2877,7 @@
     },
     {
       "date": "2028-03-20",
-      "time": "08:31",
+      "time": "08:32",
       "height": 2.4,
       "source": "Estimated"
     },
@@ -3157,7 +3147,7 @@
       "height": 2.6,
       "source": "Estimated",
       "alt": {
-        "time": "06:12",
+        "time": "06:13",
         "height": 2.7
       }
     },
@@ -3247,7 +3237,7 @@
     },
     {
       "date": "2028-05-17",
-      "time": "07:02",
+      "time": "07:03",
       "height": 2.2,
       "source": "Estimated",
       "alt": {
@@ -3435,7 +3425,7 @@
     },
     {
       "date": "2028-06-16",
-      "time": "07:14",
+      "time": "07:15",
       "height": 2.0,
       "source": "Estimated",
       "alt": {
@@ -3873,7 +3863,7 @@
     },
     {
       "date": "2028-08-26",
-      "time": "17:17",
+      "time": "17:18",
       "height": 3.1,
       "source": "Estimated"
     },
@@ -4245,7 +4235,7 @@
     },
     {
       "date": "2028-10-25",
-      "time": "18:16",
+      "time": "18:17",
       "height": 2.6,
       "source": "Estimated"
     },
@@ -4333,7 +4323,7 @@
     },
     {
       "date": "2028-11-08",
-      "time": "15:48",
+      "time": "15:49",
       "height": 3.0,
       "source": "Estimated"
     },
@@ -4405,7 +4395,7 @@
     },
     {
       "date": "2028-11-20",
-      "time": "14:44",
+      "time": "14:45",
       "height": 3.4,
       "source": "Estimated"
     },
@@ -4566,6 +4556,12 @@
     {
       "date": "2028-12-16",
       "time": "12:40",
+      "height": 3.5,
+      "source": "Estimated"
+    },
+    {
+      "date": "2028-12-17",
+      "time": "13:18",
       "height": 3.5,
       "source": "Estimated"
     }
