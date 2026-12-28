@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T11:12:21Z",
+  "generated": "2026-12-28T13:13:50Z",
   "method": "harmonic tide model \u2014 see scripts/tide/TIDES.md",
   "fit_rms_m": 0.115,
   "accuracy_check_against_training_points": {
@@ -13,10 +13,10 @@
   ],
   "n_training_points": 191,
   "window": [
-    "2026-12-27",
-    "2028-12-25"
+    "2026-12-28",
+    "2028-12-26"
   ],
-  "n_real": 5,
+  "n_real": 4,
   "official_station_offset": {
     "known": true,
     "n_overlap": 9,
@@ -35,14 +35,8 @@
     "height_rms_m": 0.129,
     "compared_with": "official, offset-adjusted"
   },
-  "n_modelled": 725,
+  "n_modelled": 726,
   "tides": [
-    {
-      "date": "2026-12-27",
-      "time": "14:55",
-      "height": 3.6,
-      "source": "Forecast"
-    },
     {
       "date": "2026-12-28",
       "time": "15:44",
@@ -4554,6 +4548,12 @@
     {
       "date": "2028-12-25",
       "time": "06:24",
+      "height": 2.3,
+      "source": "Estimated"
+    },
+    {
+      "date": "2028-12-26",
+      "time": "08:28",
       "height": 2.3,
       "source": "Estimated"
     }
