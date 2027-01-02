@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T15:11:51Z",
+  "generated": "2027-01-02T13:53:01Z",
   "source": "https://blackwatersailingclub.org.uk/events",
   "events": [
     {
@@ -17,6 +17,14 @@
       "hasTime": true,
       "excerpt": "Annual Charity Rowing race hosted by Maldon Little Ship Club. Raising money for the RNLI. https://www.mlsc.org.uk/event/rnli-row-day BSC provide 2 ribs. If you would like to take part, please find details on the MLSC…",
       "link": "https://blackwatersailingclub.org.uk/event-6854311"
+    },
+    {
+      "title": "Thursday Club Night for January",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "hasTime": true,
+      "excerpt": "For January, February and March the Thursday social night will be held on the last Thursday of the month. 28th January 25th February 25th March Bring a game along if you fancy, Scrabble, Rummikub, Cards etc Nothing…",
+      "link": "https://blackwatersailingclub.org.uk/event-6982069"
     },
     {
       "title": "RYA Connected Workshop",
@@ -41,6 +49,22 @@
       "hasTime": false,
       "excerpt": "The clubhouse is booked to host the Heybridge Gig Race event",
       "link": "https://blackwatersailingclub.org.uk/event-6849969"
+    },
+    {
+      "title": "Thursday Club Night for February",
+      "date": "2027-02-25",
+      "time": "18:30",
+      "hasTime": true,
+      "excerpt": "For January, February and March the Thursday social night will be held on the last Thursday of the month. 28th January 25th February 25th March Bring a game along if you fancy, Scrabble, Rummikub, Cards etc Nothing…",
+      "link": "https://blackwatersailingclub.org.uk/event-6982076"
+    },
+    {
+      "title": "Friday Sailor Trophy Supper",
+      "date": "2027-02-26",
+      "time": "18:00",
+      "hasTime": true,
+      "excerpt": "Friday Sailor Trophy Supper An evening to celebrate all that is Friday sailors and the trophies will be handed out for the 2026 races. Please bring a plate of food to share. The bar will be open at 6pm. Food at 6.30 pm,…",
+      "link": "https://blackwatersailingclub.org.uk/event-6982039"
     },
     {
       "title": "BJRC Dinner",
@@ -73,14 +97,6 @@
       "hasTime": true,
       "excerpt": "Important RIB safety talk for Drivers and Crew of Rescue boats - Rob Haigh and Alan Coday Ahead of the new season lets get all the PB2 drivers together to discuss expectations of drivers and crews, best practices,…",
       "link": "https://blackwatersailingclub.org.uk/event-6908633"
-    },
-    {
-      "title": "Tuesday Talk: Dave Selby",
-      "date": "2027-04-13",
-      "time": "18:30",
-      "hasTime": true,
-      "excerpt": "Tuesday Evening talk for March. A talk by Dave Selby (topic tbc) The Osea room bar opens at 18:30 and the talk starts in the main upper deck club room room at 19:30 No need to book, just turn up. Non members from other…",
-      "link": "https://blackwatersailingclub.org.uk/event-6868869"
     }
   ]
 }
